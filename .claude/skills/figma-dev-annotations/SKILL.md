@@ -2,7 +2,7 @@
 name: figma-dev-annotations
 description: Collaboratively generate and apply high-signal developer annotations as Figma comments, focusing on behavior, structure, and system logic.
 disable-model-invocation: true
-argument-hint: [what to annotate]
+argument-hint: "[what to annotate]"
 ---
 
 # Figma Dev Annotations (Collaborative Mode)
